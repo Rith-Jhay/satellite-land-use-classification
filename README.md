@@ -1,4 +1,4 @@
-# Land Use Classification from satellite imagery using cnn and transfer learning techniques.
+# Land Use Classification from Satellite Imagery
 
 ## Project Overview
 This project focuses on solving a remote sensing problem using Convolutional Neural Networks (CNNs). The goal is to classify satellite images into 10 different land use categories such as forest, river, residential, industrial, and agricultural areas.
@@ -72,8 +72,8 @@ These steps improve model generalization and performance.
 ## Training Approach
 - Optimizer: Adam
 - Loss Function: CrossEntropyLoss
-- Early stopping applied for Custom CNN
-- EfficientNet trained for fixed epochs
+- Custom CNN trained for 20 epochs
+- EfficientNet-B0 trained for 15 epochs
 
 ---
 
@@ -94,8 +94,8 @@ Additional analysis:
 
 | Model | Validation Accuracy | Test Accuracy |
 |------|--------------------|--------------|
-| Custom CNN | ~95% | ~93–94% |
-| EfficientNet-B0 | ~92% | ~91% |
+| Custom CNN | 95.2% | 93.5% |
+| EfficientNet-B0 | 92.0% | 91.3% |
 
 The custom CNN outperformed the pretrained model, indicating better adaptation to domain-specific data.
 
@@ -117,7 +117,7 @@ unzip EuroSAT_RGB.zip
 
 Open the Jupyter Notebook or Google Colab file:
 
-Code-file_Group_36.ipynb
+Code.ipynb
 
 ### Step 4: Run the Code
 
