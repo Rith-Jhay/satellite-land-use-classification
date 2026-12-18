@@ -134,7 +134,7 @@ Generate visualizations
 
 | Member | Contributions |
 |--------|--------------|
-| Rith Jayaseelan (Project Lead) | Overall project coordination, model design (Custom CNN & EfficientNet), training pipeline implementation, evaluation and results analysis, report writing (methodology & results), README preparation |
+| Rithick Jayaseelan (Project Lead) | Overall project coordination, model design (Custom CNN & EfficientNet), training pipeline implementation, evaluation and results analysis, report writing (methodology & results), README preparation |
 | Chinni Venkata Sai Karthik Maddipatla | Dataset acquisition, preprocessing pipeline, data augmentation, dataset organization, report writing (dataset section) |
 | Sudhit Jalay | Literature review, research analysis, model comparison study, report writing (literature review) |
 | Abhishek Debarki | Model training support, hyperparameter tuning, validation process, evaluation metrics analysis |
