@@ -99,6 +99,18 @@ Additional analysis:
 
 The custom CNN outperformed the pretrained model, indicating better adaptation to domain-specific data.
 
+### Model comparison
+![Validation and test accuracy for both models](images/model-comparison.png)
+
+### Training curves (Custom CNN)
+![Training and validation accuracy and loss for the custom CNN](images/training-curves-custom-cnn.png)
+
+### Confusion matrix (Custom CNN, test set)
+![Confusion matrix for the custom CNN on the test set](images/confusion-matrix-custom-cnn.png)
+
+### Sample predictions (Custom CNN)
+![Sample test images with the custom CNN predictions](images/sample-predictions-custom-cnn.png)
+
 ---
 
 ## How to Run the Project
